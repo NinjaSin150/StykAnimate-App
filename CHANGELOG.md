@@ -8,6 +8,9 @@ What's new in each version of StykAnimate.
 
 ### Added
 
+- An MCP server for AI agents: complete fight animations as projects you can open, with no scripts to run yourself (see docs/MCP.md).
+- A combat effect pack: punch, kick and heavy impacts, ground slams, sparks, dust, speed blur, power bursts and charges, energy blasts and lightning, hero and villain auras, and two duel moods for the whole stage.
+
 - A redesigned VFX panel: each effect opens as a card with its most useful controls first and the rest under More settings.
 - New value fields in the VFX panel: drag to scrub, click to type a value, and hold Shift or Alt for fine steps.
 - Angle dials, visual style pickers and a Shuffle button for effects that have a random pattern.
