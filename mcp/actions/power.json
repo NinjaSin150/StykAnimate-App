@@ -1,0 +1,873 @@
+{
+ "category": "power",
+ "actions": [
+  {
+   "id": "power-charge",
+   "name": "Power charge",
+   "category": "power",
+   "description": "Blue gathers energy: rooted wide stance, arms draw in and flare. Aura and particles belong here.",
+   "difficulty": 2,
+   "tags": [
+    "power",
+    "charge",
+    "blue"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "power-stance",
+   "facing": "left",
+   "duration": 22,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -102,
+      "head": -96,
+      "armLUpper": 212.5,
+      "armLFore": 10.5,
+      "armRUpper": -99,
+      "armRFore": 59,
+      "legLThigh": 145.8,
+      "legLShin": 87.6,
+      "legRThigh": 92.6,
+      "legRShin": 32.7
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 10,
+     "pose": {
+      "torso": -106,
+      "head": -94,
+      "armLUpper": 326.5,
+      "armLFore": 124.5,
+      "armRUpper": -67,
+      "armRFore": 84.3,
+      "legLThigh": 147.9,
+      "legLShin": 86.5,
+      "legRThigh": 93.6,
+      "legRShin": 30.7
+     }
+    },
+    {
+     "t": 16,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 4,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 170.5,
+      "armLFore": -41.7,
+      "armRUpper": -143.2,
+      "armRFore": 0.7,
+      "legLThigh": 141.6,
+      "legLShin": 90.3,
+      "legRThigh": 90.2,
+      "legRShin": 37.1
+     }
+    },
+    {
+     "t": 22,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -4,
+     "pose": {
+      "torso": -95,
+      "head": -95,
+      "armLUpper": 151.3,
+      "armLFore": -95.6,
+      "armRUpper": -81.7,
+      "armRFore": 52.6,
+      "legLThigh": 120.7,
+      "legLShin": 110.6,
+      "legRThigh": 75.4,
+      "legRShin": 55.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "power-dash",
+   "name": "Power dash",
+   "category": "power",
+   "description": "Blue explodes forward in a streaming aura dash, palm extended.",
+   "difficulty": 4,
+   "tags": [
+    "power",
+    "advance",
+    "blue",
+    "air"
+   ],
+   "impact": [
+    {
+     "t": 4,
+     "kind": "blast",
+     "target": "chest",
+     "power": 0.7
+    }
+   ],
+   "startPose": "power-stance",
+   "endPose": "power-stance",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -98,
+      "head": -92,
+      "armLUpper": 76.9,
+      "armLFore": -125.1,
+      "armRUpper": -74,
+      "armRFore": 84,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "linear",
+     "dx": -26,
+     "dy": -14,
+     "pose": {
+      "torso": -118,
+      "head": -112,
+      "armLUpper": 33.5,
+      "armLFore": -172.4,
+      "armRUpper": -23.4,
+      "armRFore": 44.9,
+      "legLThigh": 184.4,
+      "legLShin": 69.8,
+      "legRThigh": 114,
+      "legRShin": 3.4
+     }
+    },
+    {
+     "t": 4,
+     "ease": "ease-out",
+     "dx": -74,
+     "dy": -22,
+     "pose": {
+      "torso": -128,
+      "head": -122,
+      "armLUpper": 12.3,
+      "armLFore": -189.7,
+      "armRUpper": -1.8,
+      "armRFore": 6.7,
+      "legLThigh": 179.2,
+      "legLShin": 45.7,
+      "legRThigh": 106.7,
+      "legRShin": -1.1
+     }
+    },
+    {
+     "t": 7,
+     "ease": "ease-in",
+     "dx": -108,
+     "dy": -8,
+     "pose": {
+      "torso": -112,
+      "head": -106,
+      "armLUpper": -51.1,
+      "armLFore": -300,
+      "armRUpper": -3.2,
+      "armRFore": 4.8,
+      "legLThigh": 121,
+      "legLShin": 10.4,
+      "legRThigh": 65.2,
+      "legRShin": 16.7
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": -116,
+     "dy": 0,
+     "pose": {
+      "torso": -98,
+      "head": -92,
+      "armLUpper": -47.8,
+      "armLFore": -329.3,
+      "armRUpper": -10,
+      "armRFore": -1.1,
+      "legLThigh": 103.4,
+      "legLShin": 44,
+      "legRThigh": 56.4,
+      "legRShin": 47
+     }
+    }
+   ]
+  },
+  {
+   "id": "power-palm",
+   "name": "Power palm",
+   "category": "power",
+   "description": "Blue's finisher: charged palm strike that hits like a cannon.",
+   "difficulty": 5,
+   "tags": [
+    "power",
+    "strike",
+    "blue",
+    "finisher"
+   ],
+   "impact": [
+    {
+     "t": 8,
+     "kind": "blast",
+     "target": "chest",
+     "power": 1,
+     "launch": true
+    }
+   ],
+   "startPose": "power-stance",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 16,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -96,
+      "head": -90,
+      "armLUpper": 147.1,
+      "armLFore": -79.6,
+      "armRUpper": -170.9,
+      "armRFore": -22.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -86,
+      "head": -80,
+      "armLUpper": -30.9,
+      "armLFore": -238.7,
+      "armRUpper": -83.1,
+      "armRFore": 67.7,
+      "legLThigh": 134.4,
+      "legLShin": 75.1,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 8,
+     "ease": "ease-out",
+     "dx": -44,
+     "dy": 0,
+     "pose": {
+      "torso": -118,
+      "head": -112,
+      "armLUpper": 141.7,
+      "armLFore": -89.8,
+      "armRUpper": -40.7,
+      "armRFore": 44.2,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 109,
+      "legRShin": 46.4
+     }
+    },
+    {
+     "t": 11,
+     "ease": "auto",
+     "dx": -44,
+     "dy": 0,
+     "pose": {
+      "torso": -106,
+      "head": -100,
+      "armLUpper": 89.9,
+      "armLFore": -112.1,
+      "armRUpper": -45.2,
+      "armRFore": 62.5,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 109,
+      "legRShin": 46.4
+     }
+    },
+    {
+     "t": 16,
+     "ease": "auto",
+     "dx": -44,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 232.3,
+      "armLFore": 29.1,
+      "armRUpper": -92.8,
+      "armRFore": 33.3,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 109,
+      "legRShin": 46.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "aura-burst",
+   "name": "Aura burst",
+   "category": "power",
+   "description": "Radial energy pulse: arms flung wide, shockwave outward. Repels everything nearby.",
+   "difficulty": 3,
+   "tags": [
+    "power",
+    "radial",
+    "blue"
+   ],
+   "impact": [
+    {
+     "t": 4,
+     "kind": "blast",
+     "target": "radial",
+     "power": 0.9
+    }
+   ],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 12,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": -162.8,
+      "armLFore": -4.8,
+      "armRUpper": -104.3,
+      "armRFore": 53.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": -8,
+     "pose": {
+      "torso": -90,
+      "head": -96,
+      "armLUpper": -184.1,
+      "armLFore": -144.6,
+      "armRUpper": -51.2,
+      "armRFore": 31.8,
+      "legLThigh": 122.3,
+      "legLShin": 112.4,
+      "legRThigh": 68.4,
+      "legRShin": 58.4
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -4,
+     "pose": {
+      "torso": -94,
+      "head": -94,
+      "armLUpper": -198.3,
+      "armLFore": -126,
+      "armRUpper": -52.4,
+      "armRFore": 35.4,
+      "legLThigh": 127.9,
+      "legLShin": 108,
+      "legRThigh": 74.5,
+      "legRShin": 50.2
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": -212.3,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "rage-charge",
+   "name": "Rage charge",
+   "category": "power",
+   "description": "Red hunches, fists clenched, shaking with rising dark power, then rears up to full height.",
+   "difficulty": 2,
+   "tags": [
+    "power",
+    "charge",
+    "red"
+   ],
+   "impact": [],
+   "startPose": "brawler",
+   "endPose": "brawler",
+   "facing": "left",
+   "duration": 20,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -108,
+      "head": -90,
+      "armLUpper": 8.2,
+      "armLFore": 151.9,
+      "armRUpper": -24.9,
+      "armRFore": 112,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 90.8,
+      "legRShin": 41.8
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -105,
+      "head": -85,
+      "armLUpper": 12.4,
+      "armLFore": 150,
+      "armRUpper": -17.8,
+      "armRFore": 115,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 90.8,
+      "legRShin": 41.8
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -110,
+      "head": -94,
+      "armLUpper": 2.7,
+      "armLFore": 151.7,
+      "armRUpper": -31.6,
+      "armRFore": 110,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 90.8,
+      "legRShin": 41.8
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -92,
+      "armLUpper": 14.7,
+      "armLFore": 157.7,
+      "armRUpper": -20.5,
+      "armRFore": 118.3,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 90.8,
+      "legRShin": 41.8
+     }
+    },
+    {
+     "t": 15,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -4,
+     "pose": {
+      "torso": -96,
+      "head": -92,
+      "armLUpper": 91.7,
+      "armLFore": 239.6,
+      "armRUpper": -44,
+      "armRFore": 114,
+      "legLThigh": 131.9,
+      "legLShin": 93.6,
+      "legRThigh": 87.4,
+      "legRShin": 47
+     }
+    },
+    {
+     "t": 20,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -93,
+      "head": -85,
+      "armLUpper": 115.1,
+      "armLFore": 253.8,
+      "armRUpper": -185.1,
+      "armRFore": -27.1,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "dark-slam",
+   "name": "Dark slam",
+   "category": "power",
+   "description": "Red leaps and hammers both fists into the ground; the floor cracks.",
+   "difficulty": 4,
+   "tags": [
+    "power",
+    "heavy",
+    "red",
+    "finisher"
+   ],
+   "impact": [
+    {
+     "t": 9,
+     "kind": "slam",
+     "target": "ground",
+     "power": 1
+    }
+   ],
+   "startPose": "brawler",
+   "endPose": "brawler",
+   "facing": "left",
+   "duration": 24,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -93,
+      "head": -83,
+      "armLUpper": 115.1,
+      "armLFore": -106.2,
+      "armRUpper": 174.9,
+      "armRFore": -27.1,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": -42,
+     "pose": {
+      "torso": -104,
+      "head": -94,
+      "armLUpper": 226.1,
+      "armLFore": 7,
+      "armRUpper": 249.9,
+      "armRFore": 11.4,
+      "legLThigh": 186.6,
+      "legLShin": 62,
+      "legRThigh": 118,
+      "legRShin": -2.1
+     }
+    },
+    {
+     "t": 6,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -54,
+     "pose": {
+      "torso": -110,
+      "head": -98,
+      "armLUpper": 231.1,
+      "armLFore": 3.1,
+      "armRUpper": 256,
+      "armRFore": 8,
+      "legLThigh": 176.1,
+      "legLShin": 61.7,
+      "legRThigh": 117.3,
+      "legRShin": 8.5
+     }
+    },
+    {
+     "t": 9,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 14,
+     "pose": {
+      "torso": -124,
+      "head": -104,
+      "armLUpper": 66.9,
+      "armLFore": 93.7,
+      "armRUpper": 418.8,
+      "armRFore": 68.9,
+      "legLThigh": 151.7,
+      "legLShin": 84.4,
+      "legRThigh": 100.4,
+      "legRShin": 27.5
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 20,
+     "pose": {
+      "torso": -118,
+      "head": -98,
+      "armLUpper": 77.4,
+      "armLFore": 88.7,
+      "armRUpper": 421.9,
+      "armRFore": 71.9,
+      "legLThigh": 157.6,
+      "legLShin": 85.4,
+      "legRThigh": 101,
+      "legRShin": 21.6
+     }
+    },
+    {
+     "t": 18,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 6,
+     "pose": {
+      "torso": -104,
+      "head": -92,
+      "armLUpper": 47.3,
+      "armLFore": 191.1,
+      "armRUpper": 337,
+      "armRFore": 122.7,
+      "legLThigh": 143.7,
+      "legLShin": 87.1,
+      "legRThigh": 98,
+      "legRShin": 35.6
+     }
+    },
+    {
+     "t": 24,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -93,
+      "head": -83,
+      "armLUpper": 115.1,
+      "armLFore": 253.8,
+      "armRUpper": 174.9,
+      "armRFore": -27.1,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "dark-eruption",
+   "name": "Dark eruption",
+   "category": "power",
+   "description": "The cliffhanger: red plants wide, dark power erupting upward, arms spreading as he rises off his heels. Ends holding the rise.",
+   "difficulty": 5,
+   "tags": [
+    "power",
+    "charge",
+    "red",
+    "finale"
+   ],
+   "impact": [],
+   "startPose": "brawler",
+   "endPose": "rising",
+   "facing": "left",
+   "duration": 36,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -84,
+      "armLUpper": 22.2,
+      "armLFore": 171.9,
+      "armRUpper": -23,
+      "armRFore": 124.6,
+      "legLThigh": 136.4,
+      "legLShin": 97.5,
+      "legRThigh": 83.5,
+      "legRShin": 42.3
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -96,
+      "head": -88,
+      "armLUpper": 76.9,
+      "armLFore": 225.2,
+      "armRUpper": -44.2,
+      "armRFore": 104.3,
+      "legLThigh": 136.4,
+      "legLShin": 97.5,
+      "legRThigh": 83.5,
+      "legRShin": 42.3
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -4,
+     "pose": {
+      "torso": -94,
+      "head": -98,
+      "armLUpper": 127.6,
+      "armLFore": 236.9,
+      "armRUpper": -47.5,
+      "armRFore": 63.2,
+      "legLThigh": 130.1,
+      "legLShin": 102.3,
+      "legRThigh": 79.3,
+      "legRShin": 48.4
+     }
+    },
+    {
+     "t": 18,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -8,
+     "pose": {
+      "torso": -92,
+      "head": -104,
+      "armLUpper": 153.2,
+      "armLFore": 225,
+      "armRUpper": -45.8,
+      "armRFore": 41.8,
+      "legLThigh": 120.7,
+      "legLShin": 110.6,
+      "legRThigh": 72.2,
+      "legRShin": 57.6
+     }
+    },
+    {
+     "t": 24,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -12,
+     "pose": {
+      "torso": -90,
+      "head": -108,
+      "armLUpper": 178.6,
+      "armLFore": 206.3,
+      "armRUpper": -42.3,
+      "armRFore": 26.9,
+      "legLThigh": 121.5,
+      "legLShin": 111.8,
+      "legRThigh": 69.1,
+      "legRShin": 59.4
+     }
+    },
+    {
+     "t": 30,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -16,
+     "pose": {
+      "torso": -89,
+      "head": -111,
+      "armLUpper": 187.4,
+      "armLFore": 198,
+      "armRUpper": -35.7,
+      "armRFore": 18.1,
+      "legLThigh": 122.2,
+      "legLShin": 112.9,
+      "legRThigh": 68.4,
+      "legRShin": 59
+     }
+    },
+    {
+     "t": 36,
+     "ease": "auto",
+     "dx": 0,
+     "dy": -20,
+     "pose": {
+      "torso": -88,
+      "head": -114,
+      "armLUpper": 187.6,
+      "armLFore": 197.6,
+      "armRUpper": -29.8,
+      "armRFore": 9.9,
+      "legLThigh": 122.9,
+      "legLShin": 113.9,
+      "legRThigh": 67.7,
+      "legRShin": 58.6
+     }
+    }
+   ]
+  }
+ ]
+}
