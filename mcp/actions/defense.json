@@ -1,0 +1,654 @@
+{
+ "category": "defense",
+ "actions": [
+  {
+   "id": "high-block",
+   "name": "High block",
+   "category": "defense",
+   "description": "Forearm shield above and forward; absorbs overhead strikes.",
+   "difficulty": 1,
+   "tags": [
+    "defense",
+    "block"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 9,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -95,
+      "head": -89,
+      "armLUpper": 194,
+      "armLFore": -59.7,
+      "armRUpper": -166.6,
+      "armRFore": -32.8,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 195,
+      "armLFore": -50.2,
+      "armRUpper": -162.9,
+      "armRFore": -28.6,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 9,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 195,
+      "armLFore": -50.2,
+      "armRUpper": -162.9,
+      "armRFore": -28.6,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "low-block",
+   "name": "Low block",
+   "category": "defense",
+   "description": "Downward sweeping arm bar to deflect low kicks and sweeps.",
+   "difficulty": 1,
+   "tags": [
+    "defense",
+    "block"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 11,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 105.5,
+      "armLFore": -243.7,
+      "armRUpper": -211.7,
+      "armRFore": -53.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 7,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 102.7,
+      "armLFore": -246.7,
+      "armRUpper": -211.7,
+      "armRFore": -53.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 11,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 102.7,
+      "armLFore": -246.7,
+      "armRUpper": -211.7,
+      "armRFore": -53.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "parry-slip",
+   "name": "Parry and slip",
+   "category": "defense",
+   "description": "Head slips off-line while the lead hand parries across — counter-ready.",
+   "difficulty": 2,
+   "tags": [
+    "defense",
+    "dodge"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -103,
+      "head": -119,
+      "armLUpper": 157.4,
+      "armLFore": -74.9,
+      "armRUpper": -151.1,
+      "armRFore": -2.8,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -107,
+      "armLUpper": 150.8,
+      "armLFore": -77.4,
+      "armRUpper": -162.4,
+      "armRFore": -13.2,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -107,
+      "armLUpper": 150.8,
+      "armLFore": -77.4,
+      "armRUpper": -162.4,
+      "armRFore": -13.2,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "duck-under",
+   "name": "Duck under",
+   "category": "defense",
+   "description": "Deep level drop under a high strike, then rise.",
+   "difficulty": 2,
+   "tags": [
+    "defense",
+    "dodge"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 11,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 26,
+     "pose": {
+      "torso": -120,
+      "head": -94,
+      "armLUpper": 223.7,
+      "armLFore": 9.8,
+      "armRUpper": -103.7,
+      "armRFore": 18.3,
+      "legLThigh": 159.7,
+      "legLShin": 69.7,
+      "legRThigh": 115.9,
+      "legRShin": 21
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 30,
+     "pose": {
+      "torso": -124,
+      "head": -96,
+      "armLUpper": 244,
+      "armLFore": 12.4,
+      "armRUpper": -100.4,
+      "armRFore": 10.6,
+      "legLThigh": 162.9,
+      "legLShin": 68.5,
+      "legRThigh": 117,
+      "legRShin": 17.8
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -106,
+      "head": -94,
+      "armLUpper": 183.1,
+      "armLFore": -22.3,
+      "armRUpper": -100.1,
+      "armRFore": 57.9,
+      "legLThigh": 143.9,
+      "legLShin": 75.9,
+      "legRThigh": 106.1,
+      "legRShin": 35.5
+     }
+    },
+    {
+     "t": 11,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "backstep-evade",
+   "name": "Backstep evade",
+   "category": "defense",
+   "description": "Sharp hop back with a tight shell; makes a strike miss by an inch.",
+   "difficulty": 1,
+   "tags": [
+    "defense",
+    "evasion"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 18,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 157.7,
+      "armLFore": -78.9,
+      "armRUpper": -177.2,
+      "armRFore": -39.3,
+      "legLThigh": 136.7,
+      "legLShin": 95.5,
+      "legRThigh": 109.9,
+      "legRShin": 26.3
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 34,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 153.5,
+      "armLFore": -105.8,
+      "armRUpper": -199.2,
+      "armRFore": -73.6,
+      "legLThigh": 136.1,
+      "legLShin": 81.2,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 34,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 153.5,
+      "armLFore": -105.8,
+      "armRUpper": -199.2,
+      "armRFore": -73.6,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "guard-brace",
+   "name": "Guard brace",
+   "category": "defense",
+   "description": "Turtle up for impact: shell guard, slight crouch, take it on the arms.",
+   "difficulty": 1,
+   "tags": [
+    "defense",
+    "block"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -101,
+      "head": -99,
+      "armLUpper": 191.6,
+      "armLFore": -39.9,
+      "armRUpper": -144.1,
+      "armRFore": -17.4,
+      "legLThigh": 142.9,
+      "legLShin": 72.8,
+      "legRThigh": 108.3,
+      "legRShin": 36.4
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -101,
+      "head": -99,
+      "armLUpper": 190.3,
+      "armLFore": -35.6,
+      "armRUpper": -144.1,
+      "armRFore": -17.4,
+      "legLThigh": 142.9,
+      "legLShin": 72.8,
+      "legRThigh": 108.3,
+      "legRShin": 36.4
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "spin-dodge",
+   "name": "Spin dodge",
+   "category": "defense",
+   "description": "Flashy matrix lean-back with a body twist; the strike sails past the chest.",
+   "difficulty": 3,
+   "tags": [
+    "defense",
+    "dodge",
+    "flash"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-out",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -66,
+      "head": -36,
+      "armLUpper": 125.2,
+      "armLFore": -118.9,
+      "armRUpper": -210.4,
+      "armRFore": -60,
+      "legLThigh": 133.9,
+      "legLShin": 73.6,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -72,
+      "head": -46,
+      "armLUpper": 127.7,
+      "armLFore": -114.2,
+      "armRUpper": -204.8,
+      "armRFore": -46.8,
+      "legLThigh": 133.9,
+      "legLShin": 73.6,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 146.3,
+      "armLFore": -88.1,
+      "armRUpper": -182.3,
+      "armRFore": -36.7,
+      "legLThigh": 133.9,
+      "legLShin": 73.6,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    }
+   ]
+  }
+ ]
+}

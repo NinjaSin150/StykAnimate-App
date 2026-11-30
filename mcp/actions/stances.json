@@ -1,0 +1,227 @@
+{
+ "category": "stances",
+ "actions": [
+  {
+   "id": "guard-idle",
+   "name": "Guard idle",
+   "category": "stances",
+   "description": "Bouncy fighting guard; loops seamlessly. The fill animation that keeps a fighter alive between moves.",
+   "difficulty": 1,
+   "tags": [
+    "idle",
+    "loop"
+   ],
+   "loop": true,
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 5,
+     "pose": {
+      "torso": -100,
+      "head": -92,
+      "armLUpper": 150.5,
+      "armLFore": -61.8,
+      "armRUpper": -144.2,
+      "armRFore": 8.2,
+      "legLThigh": 140.2,
+      "legLShin": 74.6,
+      "legRThigh": 103.7,
+      "legRShin": 38.1
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "brawler-idle",
+   "name": "Brawler idle",
+   "category": "stances",
+   "description": "Heavier sway for a brawler: wider stance, lower hands, head hunting.",
+   "difficulty": 1,
+   "tags": [
+    "idle",
+    "loop",
+    "heavy"
+   ],
+   "loop": true,
+   "impact": [],
+   "startPose": "brawler",
+   "endPose": "brawler",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -93,
+      "head": -83,
+      "armLUpper": 115.1,
+      "armLFore": -106.2,
+      "armRUpper": 174.9,
+      "armRFore": -27.1,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 6,
+     "pose": {
+      "torso": -89,
+      "head": -76,
+      "armLUpper": 116.8,
+      "armLFore": -120.6,
+      "armRUpper": 163.6,
+      "armRFore": -38.4,
+      "legLThigh": 142.8,
+      "legLShin": 80.3,
+      "legRThigh": 99.6,
+      "legRShin": 35.9
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -93,
+      "head": -83,
+      "armLUpper": 115.1,
+      "armLFore": -106.2,
+      "armRUpper": 174.9,
+      "armRFore": -27.1,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "crane-stance",
+   "name": "Crane stance",
+   "category": "stances",
+   "description": "Kung fu one-leg crane stand with winging arms — a taunt or a ready flourish.",
+   "difficulty": 3,
+   "tags": [
+    "idle",
+    "loop",
+    "kungfu",
+    "flash"
+   ],
+   "loop": true,
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 12,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -94,
+      "head": -92,
+      "armLUpper": 161.6,
+      "armLFore": -102.3,
+      "armRUpper": -74.2,
+      "armRFore": 43.1,
+      "legLThigh": -134.9,
+      "legLShin": 74.8,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -92,
+      "head": -90,
+      "armLUpper": 154.3,
+      "armLFore": -101.4,
+      "armRUpper": -76.5,
+      "armRFore": 44.3,
+      "legLThigh": -150.4,
+      "legLShin": 60.1,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -94,
+      "head": -92,
+      "armLUpper": 161.6,
+      "armLFore": -102.3,
+      "armRUpper": -74.2,
+      "armRFore": 43.1,
+      "legLThigh": -134.9,
+      "legLShin": 74.8,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "category": "acrobatics",
+ "actions": [
+  {
+   "id": "backflip",
+   "name": "Backflip",
+   "category": "acrobatics",
+   "description": "Full backward somersault from standing — evasion with style.",
+   "difficulty": 4,
+   "tags": [
+    "air",
+    "flash",
+    "evasion"
+   ],
+   "rotational": true,
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 17,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -92,
+      "head": -86,
+      "armLUpper": 87.5,
+      "armLFore": -114.5,
+      "armRUpper": -242.6,
+      "armRFore": -84.6,
+      "legLThigh": 142.3,
+      "legLShin": 71.3,
+      "legRThigh": 108.3,
+      "legRShin": 36.4
+     }
+    },
+    {
+     "t": 3,
+     "ease": "linear",
+     "dx": 0,
+     "dy": -10,
+     "pose": {
+      "torso": -124,
+      "head": -110,
+      "armLUpper": -33.6,
+      "armLFore": -271.7,
+      "armRUpper": -397.5,
+      "armRFore": 63.3,
+      "legLThigh": 159.1,
+      "legLShin": 53.3,
+      "legRThigh": 115.2,
+      "legRShin": 22.7
+     }
+    },
+    {
+     "t": 4,
+     "ease": "linear",
+     "dx": 0,
+     "dy": -30,
+     "pose": {
+      "torso": -160,
+      "head": -140,
+      "armLUpper": -16.9,
+      "armLFore": -332.6,
+      "armRUpper": -367.1,
+      "armRFore": 3.1,
+      "legLThigh": 64.2,
+      "legLShin": 164.7,
+      "legRThigh": 117.5,
+      "legRShin": 21.9
+     }
+    },
+    {
+     "t": 6,
+     "ease": "linear",
+     "dx": 0,
+     "dy": -76,
+     "pose": {
+      "torso": -250,
+      "head": -226,
+      "armLUpper": -73.4,
+      "armLFore": -367.8,
+      "armRUpper": -405.3,
+      "armRFore": -34.4,
+      "legLThigh": 76.6,
+      "legLShin": 133.4,
+      "legRThigh": 57.6,
+      "legRShin": 98.6
+     }
+    },
+    {
+     "t": 8,
+     "ease": "linear",
+     "dx": 0,
+     "dy": -72,
+     "pose": {
+      "torso": -330,
+      "head": -312,
+      "armLUpper": -191.2,
+      "armLFore": -439.9,
+      "armRUpper": -530.7,
+      "armRFore": -53.2,
+      "legLThigh": 76.6,
+      "legLShin": 136,
+      "legRThigh": 57.6,
+      "legRShin": 98.6
+     }
+    },
+    {
+     "t": 11,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -10,
+     "pose": {
+      "torso": -404,
+      "head": -394,
+      "armLUpper": -211.2,
+      "armLFore": -475.6,
+      "armRUpper": -567.1,
+      "armRFore": -88.7,
+      "legLThigh": 151.3,
+      "legLShin": 67.7,
+      "legRThigh": 111.3,
+      "legRShin": 31.1
+     }
+    },
+    {
+     "t": 13,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 8,
+     "pose": {
+      "torso": -418,
+      "head": -410,
+      "armLUpper": -209.2,
+      "armLFore": -456.1,
+      "armRUpper": -555.2,
+      "armRFore": -65.6,
+      "legLThigh": 153.6,
+      "legLShin": 68.5,
+      "legRThigh": 111.5,
+      "legRShin": 27
+     }
+    },
+    {
+     "t": 17,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -457,
+      "head": -451,
+      "armLUpper": -212.3,
+      "armLFore": -437.6,
+      "armRUpper": -528.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  }
+ ]
+}

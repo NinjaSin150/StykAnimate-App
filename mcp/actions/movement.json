@@ -1,0 +1,559 @@
+{
+ "category": "movement",
+ "actions": [
+  {
+   "id": "step-forward",
+   "name": "Step forward",
+   "category": "movement",
+   "description": "Lead-foot step with weight transfer; closes distance without commitment.",
+   "difficulty": 1,
+   "tags": [
+    "footwork"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 6,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 134.6,
+      "legLShin": 104.4,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": -22,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 171.2,
+      "armLFore": -33.8,
+      "armRUpper": -123.3,
+      "armRFore": 21.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "step-back",
+   "name": "Step back",
+   "category": "movement",
+   "description": "Rear-foot step away; resets spacing.",
+   "difficulty": 1,
+   "tags": [
+    "footwork"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 6,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 149.4,
+      "armLFore": -73.3,
+      "armRUpper": -162.4,
+      "armRFore": -13.2,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 74.9,
+      "legRShin": 44.7
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 22,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 148.1,
+      "armLFore": -103.9,
+      "armRUpper": -197.7,
+      "armRFore": -62.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "dash-forward",
+   "name": "Dash forward",
+   "category": "movement",
+   "description": "Explosive two-step advance with a forward lean; the gap-closer.",
+   "difficulty": 2,
+   "tags": [
+    "footwork",
+    "aggressive"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "linear",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 155.8,
+      "armLFore": -61.1,
+      "armRUpper": -148.4,
+      "armRFore": -0.6,
+      "legLThigh": 127.9,
+      "legLShin": 117.8,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "linear",
+     "dx": -24,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 202,
+      "armLFore": -0.5,
+      "armRUpper": -107.1,
+      "armRFore": 27.7,
+      "legLThigh": 137,
+      "legLShin": 88,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 7,
+     "ease": "auto",
+     "dx": -50,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 233.7,
+      "armLFore": 26.7,
+      "armRUpper": -82.6,
+      "armRFore": 31.9,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": -50,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 225.1,
+      "armLFore": 20.7,
+      "armRUpper": -86.4,
+      "armRFore": 33.2,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "retreat-hop",
+   "name": "Retreat hop",
+   "category": "movement",
+   "description": "Both-feet hop backward out of range; keeps the guard up.",
+   "difficulty": 1,
+   "tags": [
+    "footwork",
+    "evasion"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 14,
+     "dy": -10,
+     "pose": {
+      "torso": -99,
+      "head": -93,
+      "armLUpper": 133.9,
+      "armLFore": -100.9,
+      "armRUpper": -201.2,
+      "armRFore": -48.8,
+      "legLThigh": 165.5,
+      "legLShin": 61.7,
+      "legRThigh": 113.2,
+      "legRShin": 17.9
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 40,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 155.9,
+      "armLFore": -123,
+      "armRUpper": -203.8,
+      "armRFore": -87.6,
+      "legLThigh": 136.7,
+      "legLShin": 95.5,
+      "legRThigh": 110.3,
+      "legRShin": 47
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 40,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 155.9,
+      "armLFore": -123,
+      "armRUpper": -203.8,
+      "armRFore": -87.6,
+      "legLThigh": 137,
+      "legLShin": 89.7,
+      "legRThigh": 110.3,
+      "legRShin": 47
+     }
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "name": "Jump",
+   "category": "movement",
+   "description": "Neutral vertical jump with a tuck; the base for aerial moves.",
+   "difficulty": 2,
+   "tags": [
+    "air"
+   ],
+   "impact": [],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 16,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 10,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 164.5,
+      "armLFore": -64.6,
+      "armRUpper": -155.1,
+      "armRFore": -18.1,
+      "legLThigh": 143.4,
+      "legLShin": 68.6,
+      "legRThigh": 110.8,
+      "legRShin": 35.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -52,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 70.5,
+      "armLFore": -142.6,
+      "armRUpper": -329.1,
+      "armRFore": -177.1,
+      "legLThigh": 150.2,
+      "legLShin": 51.4,
+      "legRThigh": 118.2,
+      "legRShin": 32.5
+     }
+    },
+    {
+     "t": 8,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -60,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 63.3,
+      "armLFore": -157.3,
+      "armRUpper": -328.6,
+      "armRFore": -186.3,
+      "legLThigh": 142.8,
+      "legLShin": 63,
+      "legRThigh": 108.9,
+      "legRShin": 41.3
+     }
+    },
+    {
+     "t": 11,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -12,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 158.9,
+      "armLFore": -52.8,
+      "armRUpper": -163.9,
+      "armRFore": -365.9,
+      "legLThigh": 151.4,
+      "legLShin": 63.6,
+      "legRThigh": 111.3,
+      "legRShin": 31.1
+     }
+    },
+    {
+     "t": 13,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 6,
+     "pose": {
+      "torso": -101,
+      "head": -95,
+      "armLUpper": 183.6,
+      "armLFore": -45.3,
+      "armRUpper": -154.7,
+      "armRFore": -372.9,
+      "legLThigh": 151.3,
+      "legLShin": 67.7,
+      "legRThigh": 111.5,
+      "legRShin": 27
+     }
+    },
+    {
+     "t": 16,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 170.7,
+      "armLFore": -54.6,
+      "armRUpper": -168.1,
+      "armRFore": -379.1,
+      "legLThigh": 146.3,
+      "legLShin": 70.6,
+      "legRThigh": 108.9,
+      "legRShin": 32.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "land-recover",
+   "name": "Land and recover",
+   "category": "movement",
+   "description": "Deep absorb after a fall: crouch through, then rise to guard.",
+   "difficulty": 1,
+   "tags": [
+    "landing"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -20,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 116,
+      "armLFore": -92.3,
+      "armRUpper": -135.7,
+      "armRFore": 22.3,
+      "legLThigh": 177.7,
+      "legLShin": 65.7,
+      "legRThigh": 114,
+      "legRShin": 3.4
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 22,
+     "pose": {
+      "torso": -112,
+      "head": -106,
+      "armLUpper": 200.7,
+      "armLFore": -1.3,
+      "armRUpper": -101.2,
+      "armRFore": 42.3,
+      "legLThigh": 157.4,
+      "legLShin": 74.4,
+      "legRThigh": 106.5,
+      "legRShin": 21.1
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  }
+ ]
+}
