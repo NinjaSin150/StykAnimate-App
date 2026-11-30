@@ -1,0 +1,1125 @@
+{
+ "category": "kicks",
+ "actions": [
+  {
+   "id": "front-kick",
+   "name": "Front kick",
+   "category": "kicks",
+   "description": "Chambered push kick to the midsection; stops an advance cold.",
+   "difficulty": 2,
+   "tags": [
+    "strike",
+    "kick"
+   ],
+   "impact": [
+    {
+     "t": 5,
+     "kind": "kick",
+     "target": "gut",
+     "power": 0.6
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 12,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -101,
+      "head": -95,
+      "armLUpper": 151.5,
+      "armLFore": -68.7,
+      "armRUpper": -156.7,
+      "armRFore": -7.7,
+      "legLThigh": 202,
+      "legLShin": 60.3,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 200,
+      "armLFore": -2,
+      "armRUpper": -108.2,
+      "armRFore": 38.7,
+      "legLThigh": 212.4,
+      "legLShin": 171.4,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 150.4,
+      "armLFore": -71,
+      "armRUpper": -115.8,
+      "armRFore": 36.5,
+      "legLThigh": 193.4,
+      "legLShin": 61.4,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "snap-kick",
+   "name": "Snap kick",
+   "category": "kicks",
+   "description": "Fast head-height round snap with the shin; whips out and back.",
+   "difficulty": 3,
+   "tags": [
+    "strike",
+    "kick",
+    "fast"
+   ],
+   "impact": [
+    {
+     "t": 5,
+     "kind": "kick",
+     "target": "head",
+     "power": 0.65
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 11,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -103,
+      "head": -97,
+      "armLUpper": 154.3,
+      "armLFore": -63.7,
+      "armRUpper": -151.1,
+      "armRFore": -2.8,
+      "legLThigh": 239.6,
+      "legLShin": 92.4,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -106,
+      "head": -100,
+      "armLUpper": 159.5,
+      "armLFore": -55.6,
+      "armRUpper": -143.2,
+      "armRFore": 3.3,
+      "legLThigh": 215,
+      "legLShin": 224.1,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 7,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -102,
+      "head": -96,
+      "armLUpper": 152.8,
+      "armLFore": -66.2,
+      "armRUpper": -153.9,
+      "armRFore": -5.2,
+      "legLThigh": 225,
+      "legLShin": 83.9,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 11,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "roundhouse-kick",
+   "name": "Roundhouse kick",
+   "category": "kicks",
+   "description": "Turning kick through the head height with a lean-away counterbalance.",
+   "difficulty": 4,
+   "tags": [
+    "strike",
+    "kick",
+    "power",
+    "spin"
+   ],
+   "impact": [
+    {
+     "t": 7,
+     "kind": "kick",
+     "target": "head",
+     "power": 0.8
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 14,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -88,
+      "head": -74,
+      "armLUpper": 145.7,
+      "armLFore": -93.5,
+      "armRUpper": -188.9,
+      "armRFore": -45.5,
+      "legLThigh": 204,
+      "legLShin": 75,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 5,
+     "ease": "linear",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -74,
+      "head": -56,
+      "armLUpper": 174.3,
+      "armLFore": -39.1,
+      "armRUpper": -128.2,
+      "armRFore": 29.8,
+      "legLThigh": 255,
+      "legLShin": 121.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 7,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -70,
+      "head": -50,
+      "armLUpper": 179.3,
+      "armLFore": -40.8,
+      "armRUpper": -137,
+      "armRFore": 16.3,
+      "legLThigh": 223.8,
+      "legLShin": 214.9,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -82,
+      "head": -70,
+      "armLUpper": 157.7,
+      "armLFore": -54,
+      "armRUpper": -102.9,
+      "armRFore": 43.3,
+      "legLThigh": 219.9,
+      "legLShin": 98.5,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    },
+    {
+     "t": 14,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 95.8,
+      "legRShin": 42.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "side-kick",
+   "name": "Side kick",
+   "category": "kicks",
+   "description": "Thrusting side kick with the body leaned well back; a wall of shin.",
+   "difficulty": 3,
+   "tags": [
+    "strike",
+    "kick",
+    "power"
+   ],
+   "impact": [
+    {
+     "t": 6,
+     "kind": "kick",
+     "target": "gut",
+     "power": 0.75
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 13,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -88,
+      "head": -82,
+      "armLUpper": 147.2,
+      "armLFore": -62.9,
+      "armRUpper": -188.9,
+      "armRFore": -45.5,
+      "legLThigh": 128.6,
+      "legLShin": -20,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -66,
+      "head": -40,
+      "armLUpper": 170.7,
+      "armLFore": -43.9,
+      "armRUpper": -140.4,
+      "armRFore": 17.6,
+      "legLThigh": 202.4,
+      "legLShin": -181.1,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 9,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -80,
+      "head": -66,
+      "armLUpper": 206.6,
+      "armLFore": 4.6,
+      "armRUpper": -91.2,
+      "armRFore": 60.6,
+      "legLThigh": 205.5,
+      "legLShin": -292,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 13,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": -280.3,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "axe-kick",
+   "name": "Axe kick",
+   "category": "kicks",
+   "description": "Leg swings up overhead then crashes straight down through the collar.",
+   "difficulty": 4,
+   "tags": [
+    "strike",
+    "kick",
+    "heavy"
+   ],
+   "impact": [
+    {
+     "t": 8,
+     "kind": "kick",
+     "target": "head",
+     "power": 0.85
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 15,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 155.8,
+      "armLFore": -61.1,
+      "armRUpper": -148.4,
+      "armRFore": -0.6,
+      "legLThigh": 177.3,
+      "legLShin": -43.2,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "linear",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -106,
+      "head": -94,
+      "armLUpper": 159.5,
+      "armLFore": -55.6,
+      "armRUpper": -143.2,
+      "armRFore": 3.3,
+      "legLThigh": 229.2,
+      "legLShin": -121.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 8,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -112,
+      "head": -96,
+      "armLUpper": 173.8,
+      "armLFore": -37.8,
+      "armRUpper": -129.8,
+      "armRFore": 10.9,
+      "legLThigh": 214,
+      "legLShin": -267,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 11,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -88,
+      "armLUpper": 155.8,
+      "armLFore": -61.1,
+      "armRUpper": -148.4,
+      "armRFore": -0.6,
+      "legLThigh": 196.3,
+      "legLShin": -291.8,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 15,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": -280.3,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "knee-strike",
+   "name": "Knee strike",
+   "category": "kicks",
+   "description": "Climbing knee into the gut with hands pulling back; clinch range.",
+   "difficulty": 2,
+   "tags": [
+    "strike",
+    "kick",
+    "close"
+   ],
+   "impact": [
+    {
+     "t": 4,
+     "kind": "kick",
+     "target": "gut",
+     "power": 0.55
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -102,
+      "head": -96,
+      "armLUpper": 124.5,
+      "armLFore": -99.3,
+      "armRUpper": -253,
+      "armRFore": -104.9,
+      "legLThigh": 133.4,
+      "legLShin": -79.6,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 4,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -106,
+      "head": -100,
+      "armLUpper": 132.7,
+      "armLFore": -90.7,
+      "armRUpper": -242.3,
+      "armRFore": -92.3,
+      "legLThigh": 176.1,
+      "legLShin": -63.8,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 7,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -94,
+      "armLUpper": 139.1,
+      "armLFore": -85.7,
+      "armRUpper": -243.8,
+      "armRFore": -103.3,
+      "legLThigh": 202,
+      "legLShin": 60.3,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "low-sweep",
+   "name": "Low sweep",
+   "category": "kicks",
+   "description": "Crouched sweep along the ground to take the base out.",
+   "difficulty": 3,
+   "tags": [
+    "strike",
+    "kick",
+    "low"
+   ],
+   "impact": [
+    {
+     "t": 5,
+     "kind": "kick",
+     "target": "legs",
+     "power": 0.5
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 13,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 20,
+     "pose": {
+      "torso": -112,
+      "head": -106,
+      "armLUpper": 273.4,
+      "armLFore": 70.4,
+      "armRUpper": -84.2,
+      "armRFore": 54.5,
+      "legLThigh": 145,
+      "legLShin": 52.8,
+      "legRThigh": 110.6,
+      "legRShin": 24.6
+     }
+    },
+    {
+     "t": 5,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 24,
+     "pose": {
+      "torso": -118,
+      "head": -112,
+      "armLUpper": 266.2,
+      "armLFore": 44.7,
+      "armRUpper": -85.1,
+      "armRFore": 41.3,
+      "legLThigh": 173.7,
+      "legLShin": 123.1,
+      "legRThigh": 115.2,
+      "legRShin": 22.7
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 12,
+     "pose": {
+      "torso": -108,
+      "head": -102,
+      "armLUpper": 289.6,
+      "armLFore": 87.6,
+      "armRUpper": -71.9,
+      "armRFore": 76,
+      "legLThigh": 160.4,
+      "legLShin": 78.9,
+      "legRThigh": 110.4,
+      "legRShin": 32.8
+     }
+    },
+    {
+     "t": 13,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "push-launch-kick",
+   "name": "Launch kick",
+   "category": "kicks",
+   "description": "Full-body thrust kick that sends the opponent flying; a set piece.",
+   "difficulty": 4,
+   "tags": [
+    "strike",
+    "kick",
+    "launcher"
+   ],
+   "impact": [
+    {
+     "t": 6,
+     "kind": "kick",
+     "target": "chest",
+     "power": 0.95,
+     "launch": true
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 14,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -92,
+      "head": -86,
+      "armLUpper": 157.5,
+      "armLFore": -44.5,
+      "armRUpper": -147,
+      "armRFore": 10.6,
+      "legLThigh": 148.1,
+      "legLShin": -9.9,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "ease-out",
+     "dx": -26,
+     "dy": 0,
+     "pose": {
+      "torso": -68,
+      "head": -46,
+      "armLUpper": 237.7,
+      "armLFore": 26.1,
+      "armRUpper": -83.3,
+      "armRFore": 50.4,
+      "legLThigh": 238.8,
+      "legLShin": 168.6,
+      "legRThigh": 77.3,
+      "legRShin": 43.8
+     }
+    },
+    {
+     "t": 9,
+     "ease": "auto",
+     "dx": -26,
+     "dy": 0,
+     "pose": {
+      "torso": -80,
+      "head": -66,
+      "armLUpper": 266,
+      "armLFore": 44.6,
+      "armRUpper": -65.5,
+      "armRFore": 50.5,
+      "legLThigh": 209.5,
+      "legLShin": 68.1,
+      "legRThigh": 77.3,
+      "legRShin": 43.8
+     }
+    },
+    {
+     "t": 14,
+     "ease": "auto",
+     "dx": -26,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 180.6,
+      "armLFore": -22,
+      "armRUpper": -116.6,
+      "armRFore": 25.7,
+      "legLThigh": 127.2,
+      "legLShin": 61.6,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "butterfly-kick",
+   "name": "Butterfly kick",
+   "category": "kicks",
+   "description": "Kung fu aerial: body horizontal mid-flight, both legs sweeping overhead. Pure flash.",
+   "difficulty": 5,
+   "tags": [
+    "strike",
+    "kick",
+    "air",
+    "kungfu",
+    "flash"
+   ],
+   "rotational": true,
+   "impact": [
+    {
+     "t": 9,
+     "kind": "kick",
+     "target": "head",
+     "power": 0.7
+    }
+   ],
+   "startPose": "guard",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 19,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -19.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -104,
+      "head": -98,
+      "armLUpper": 205.7,
+      "armLFore": -13.7,
+      "armRUpper": -52.2,
+      "armRFore": 82.3,
+      "legLThigh": 139.4,
+      "legLShin": -88.1,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    },
+    {
+     "t": 6,
+     "ease": "linear",
+     "dx": 0,
+     "dy": -46,
+     "pose": {
+      "torso": -150,
+      "head": -120,
+      "armLUpper": 318.3,
+      "armLFore": 0.3,
+      "armRUpper": -13,
+      "armRFore": -2.9,
+      "legLThigh": 110.3,
+      "legLShin": -133.2,
+      "legRThigh": 100.5,
+      "legRShin": -27.3
+     }
+    },
+    {
+     "t": 9,
+     "ease": "ease-out",
+     "dx": -30,
+     "dy": -56,
+     "pose": {
+      "torso": -172,
+      "head": -132,
+      "armLUpper": 337.1,
+      "armLFore": -14.3,
+      "armRUpper": -15.7,
+      "armRFore": -7.7,
+      "legLThigh": 132.9,
+      "legLShin": -123.8,
+      "legRThigh": 65.4,
+      "legRShin": -59
+     }
+    },
+    {
+     "t": 12,
+     "ease": "ease-in",
+     "dx": -50,
+     "dy": -30,
+     "pose": {
+      "torso": -130,
+      "head": -108,
+      "armLUpper": 345.7,
+      "armLFore": -5.2,
+      "armRUpper": -7.7,
+      "armRFore": 0.5,
+      "legLThigh": 165,
+      "legLShin": 31.5,
+      "legRThigh": 83.7,
+      "legRShin": -5.1
+     }
+    },
+    {
+     "t": 15,
+     "ease": "ease-out",
+     "dx": -62,
+     "dy": 6,
+     "pose": {
+      "torso": -106,
+      "head": -96,
+      "armLUpper": 334.7,
+      "armLFore": -15.7,
+      "armRUpper": -16.5,
+      "armRFore": -7.8,
+      "legLThigh": 131,
+      "legLShin": 55.9,
+      "legRThigh": 83.7,
+      "legRShin": 33.1
+     }
+    },
+    {
+     "t": 19,
+     "ease": "auto",
+     "dx": -62,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 263.1,
+      "armLFore": 45.2,
+      "armRUpper": -74.4,
+      "armRFore": 30.7,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  }
+ ]
+}
