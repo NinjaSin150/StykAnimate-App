@@ -1,0 +1,815 @@
+{
+ "category": "reactions",
+ "actions": [
+  {
+   "id": "hit-head-snap",
+   "name": "Head snap",
+   "category": "reactions",
+   "description": "Light head strike: whiplash away, wobble, recover the guard.",
+   "difficulty": 1,
+   "tags": [
+    "reaction",
+    "light"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 8,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 4,
+     "dy": 0,
+     "pose": {
+      "torso": -90,
+      "head": -60,
+      "armLUpper": 131,
+      "armLFore": -89.1,
+      "armRUpper": -170.7,
+      "armRFore": -12.7,
+      "legLThigh": 136.4,
+      "legLShin": 82.9,
+      "legRThigh": 103.4,
+      "legRShin": 44
+     }
+    },
+    {
+     "t": 2,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -95,
+      "head": -81,
+      "armLUpper": 137.7,
+      "armLFore": -87.6,
+      "armRUpper": -159.5,
+      "armRFore": -1.5,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -92,
+      "head": -70,
+      "armLUpper": 137.4,
+      "armLFore": -92.7,
+      "armRUpper": -175.3,
+      "armRFore": -17.3,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 146.3,
+      "armLFore": -88.1,
+      "armRUpper": -182.3,
+      "armRFore": -36.7,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "hit-gut-fold",
+   "name": "Gut fold",
+   "category": "reactions",
+   "description": "Body shot doubles him over; arms clutch, then rise back up.",
+   "difficulty": 1,
+   "tags": [
+    "reaction",
+    "light"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 10,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 0,
+     "dy": 10,
+     "pose": {
+      "torso": -122,
+      "head": -96,
+      "armLUpper": -72.6,
+      "armLFore": 85.4,
+      "armRUpper": -83.8,
+      "armRFore": 63.2,
+      "legLThigh": 144,
+      "legLShin": 70.1,
+      "legRThigh": 110.8,
+      "legRShin": 35.2
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 6,
+     "pose": {
+      "torso": -118,
+      "head": -96,
+      "armLUpper": -51.9,
+      "armLFore": 106.1,
+      "armRUpper": -72.8,
+      "armRFore": 81.7,
+      "legLThigh": 140.6,
+      "legLShin": 72.5,
+      "legRThigh": 108.7,
+      "legRShin": 38.8
+     }
+    },
+    {
+     "t": 7,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -102,
+      "head": -90,
+      "armLUpper": -221.3,
+      "armLFore": -63.3,
+      "armRUpper": 13.1,
+      "armRFore": 171.1,
+      "legLThigh": 135.4,
+      "legLShin": 78.1,
+      "legRThigh": 102.7,
+      "legRShin": 43.8
+     }
+    },
+    {
+     "t": 10,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": -212.3,
+      "armLFore": -77.6,
+      "armRUpper": 191.9,
+      "armRFore": 340.9,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "hit-stagger",
+   "name": "Stagger",
+   "category": "reactions",
+   "description": "Rocked: two drunken backsteps with windmilling arms before the guard returns.",
+   "difficulty": 2,
+   "tags": [
+    "reaction",
+    "medium"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 15,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 6,
+     "dy": 0,
+     "pose": {
+      "torso": -86,
+      "head": -62,
+      "armLUpper": 103,
+      "armLFore": -114,
+      "armRUpper": -67.1,
+      "armRFore": 90.9,
+      "legLThigh": 136.7,
+      "legLShin": 84.5,
+      "legRThigh": 104.8,
+      "legRShin": 44.6
+     }
+    },
+    {
+     "t": 2,
+     "ease": "auto",
+     "dx": 18,
+     "dy": 0,
+     "pose": {
+      "torso": -102,
+      "head": -92,
+      "armLUpper": 104.2,
+      "armLFore": -133,
+      "armRUpper": -97.3,
+      "armRFore": 43.2,
+      "legLThigh": 136.7,
+      "legLShin": 95.5,
+      "legRThigh": 98.9,
+      "legRShin": 42.8
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 30,
+     "dy": 0,
+     "pose": {
+      "torso": -88,
+      "head": -68,
+      "armLUpper": 128.4,
+      "armLFore": -128.4,
+      "armRUpper": -215.3,
+      "armRFore": -57.3,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 107.6,
+      "legRShin": 45.7
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 44,
+     "dy": 0,
+     "pose": {
+      "torso": -100,
+      "head": -92,
+      "armLUpper": 146.7,
+      "armLFore": -123,
+      "armRUpper": -204.4,
+      "armRFore": -46.4,
+      "legLThigh": 137,
+      "legLShin": 91.6,
+      "legRThigh": 98.9,
+      "legRShin": 42.8
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 44,
+     "dy": 0,
+     "pose": {
+      "torso": -94,
+      "head": -84,
+      "armLUpper": 156.3,
+      "armLFore": -128.7,
+      "armRUpper": -206.6,
+      "armRFore": -93.8,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 98.9,
+      "legRShin": 42.8
+     }
+    },
+    {
+     "t": 15,
+     "ease": "auto",
+     "dx": 44,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 158.4,
+      "armLFore": -127.5,
+      "armRUpper": -203.8,
+      "armRFore": -92.4,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 98.9,
+      "legRShin": 42.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "knockdown",
+   "name": "Knockdown",
+   "category": "reactions",
+   "description": "Knocked off the feet: airborne arc backward, crash, bounce, settle flat.",
+   "difficulty": 3,
+   "tags": [
+    "reaction",
+    "heavy"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "down",
+   "facing": "left",
+   "duration": 14,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 10,
+     "dy": -18,
+     "pose": {
+      "torso": -76,
+      "head": -46,
+      "armLUpper": 58.4,
+      "armLFore": -166.2,
+      "armRUpper": 12.9,
+      "armRFore": 165.8,
+      "legLThigh": -176.7,
+      "legLShin": 55.3,
+      "legRThigh": 134.3,
+      "legRShin": 9.8
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 34,
+     "dy": -34,
+     "pose": {
+      "torso": -48,
+      "head": -22,
+      "armLUpper": 99.7,
+      "armLFore": -140.9,
+      "armRUpper": 69.7,
+      "armRFore": 201.7,
+      "legLThigh": -148.5,
+      "legLShin": 97.1,
+      "legRThigh": 177.3,
+      "legRShin": 40.5
+     }
+    },
+    {
+     "t": 6,
+     "ease": "ease-in",
+     "dx": 62,
+     "dy": 8,
+     "pose": {
+      "torso": -20,
+      "head": -2,
+      "armLUpper": 168.5,
+      "armLFore": -119.1,
+      "armRUpper": 147.6,
+      "armRFore": 252.3,
+      "legLThigh": -153.1,
+      "legLShin": 117.6,
+      "legRThigh": 197.7,
+      "legRShin": 72.6
+     }
+    },
+    {
+     "t": 8,
+     "ease": "ease-out",
+     "dx": 78,
+     "dy": 22,
+     "pose": {
+      "torso": -6,
+      "head": 2,
+      "armLUpper": 188,
+      "armLFore": -160.8,
+      "armRUpper": 160,
+      "armRFore": 221.8,
+      "legLThigh": -174.7,
+      "legLShin": 120.8,
+      "legRThigh": 181.9,
+      "legRShin": 80.9
+     }
+    },
+    {
+     "t": 10,
+     "ease": "ease-in",
+     "dx": 86,
+     "dy": 26,
+     "pose": {
+      "torso": -12,
+      "head": -6,
+      "armLUpper": 176.5,
+      "armLFore": -173.3,
+      "armRUpper": 162,
+      "armRFore": 197.1,
+      "legLThigh": -193.7,
+      "legLShin": 127,
+      "legRThigh": 172,
+      "legRShin": 85.1
+     }
+    },
+    {
+     "t": 14,
+     "ease": "auto",
+     "dx": 90,
+     "dy": 28,
+     "pose": {
+      "torso": -8,
+      "head": -4,
+      "armLUpper": 177.9,
+      "armLFore": -172.5,
+      "armRUpper": 175.2,
+      "armRFore": 186.1,
+      "legLThigh": -203.9,
+      "legLShin": 131.4,
+      "legRThigh": 168.5,
+      "legRShin": 85.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "ground-getup",
+   "name": "Get up",
+   "category": "reactions",
+   "description": "From lying flat: roll to a knee, plant, rise to guard. Pairs with knockdown.",
+   "difficulty": 3,
+   "tags": [
+    "recovery"
+   ],
+   "impact": [],
+   "startPose": "down",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 16,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 28,
+     "pose": {
+      "torso": -8,
+      "head": -4,
+      "armLUpper": 129.7,
+      "armLFore": -86.9,
+      "armRUpper": 119.6,
+      "armRFore": -82.4,
+      "legLThigh": 151.8,
+      "legLShin": 42.9,
+      "legRThigh": 19.4,
+      "legRShin": 120.8
+     }
+    },
+    {
+     "t": 4,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 16,
+     "pose": {
+      "torso": -34,
+      "head": -22,
+      "armLUpper": 105.6,
+      "armLFore": -115.2,
+      "armRUpper": 72.4,
+      "armRFore": -129.8,
+      "legLThigh": 172.6,
+      "legLShin": 41.1,
+      "legRThigh": 7.3,
+      "legRShin": 113.8
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 10,
+     "pose": {
+      "torso": -56,
+      "head": -46,
+      "armLUpper": 93.1,
+      "armLFore": -118.3,
+      "armRUpper": 23.8,
+      "armRFore": -178.2,
+      "legLThigh": 179.1,
+      "legLShin": 48.2,
+      "legRThigh": 17.1,
+      "legRShin": 105.7
+     }
+    },
+    {
+     "t": 8,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 6,
+     "pose": {
+      "torso": -76,
+      "head": -66,
+      "armLUpper": 78.3,
+      "armLFore": -123.7,
+      "armRUpper": -27,
+      "armRFore": -229,
+      "legLThigh": 187,
+      "legLShin": 55.7,
+      "legRThigh": 98.7,
+      "legRShin": 23.1
+     }
+    },
+    {
+     "t": 12,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -94,
+      "head": -86,
+      "armLUpper": 133.7,
+      "armLFore": -68.3,
+      "armRUpper": -148.9,
+      "armRFore": -350.9,
+      "legLThigh": 145,
+      "legLShin": 80.8,
+      "legRThigh": 90.8,
+      "legRShin": 41.8
+     }
+    },
+    {
+     "t": 16,
+     "ease": "auto",
+     "dx": 0,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 147.7,
+      "armLFore": -77.6,
+      "armRUpper": -168.1,
+      "armRFore": -379.1,
+      "legLThigh": 135.8,
+      "legLShin": 79.7,
+      "legRThigh": 100.4,
+      "legRShin": 43.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "launched-fly",
+   "name": "Launched fly",
+   "category": "reactions",
+   "description": "Blasted off the feet, flying back arms-trailing with legs ahead of him.",
+   "difficulty": 3,
+   "tags": [
+    "reaction",
+    "heavy",
+    "air"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "air",
+   "facing": "left",
+   "duration": 9,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 12,
+     "dy": -20,
+     "pose": {
+      "torso": -62,
+      "head": -36,
+      "armLUpper": 64.3,
+      "armLFore": -162,
+      "armRUpper": 30.2,
+      "armRFore": 165.3,
+      "legLThigh": -127,
+      "legLShin": 95.7,
+      "legRThigh": 171.6,
+      "legRShin": 13.6
+     }
+    },
+    {
+     "t": 3,
+     "ease": "auto",
+     "dx": 48,
+     "dy": -34,
+     "pose": {
+      "torso": -40,
+      "head": -20,
+      "armLUpper": 105.4,
+      "armLFore": -145.8,
+      "armRUpper": 77.3,
+      "armRFore": 198.9,
+      "legLThigh": -149.9,
+      "legLShin": 125.8,
+      "legRThigh": 211.7,
+      "legRShin": 84.4
+     }
+    },
+    {
+     "t": 6,
+     "ease": "auto",
+     "dx": 86,
+     "dy": -18,
+     "pose": {
+      "torso": -28,
+      "head": -14,
+      "armLUpper": 154,
+      "armLFore": -149.2,
+      "armRUpper": 127.8,
+      "armRFore": 220.7,
+      "legLThigh": -184.8,
+      "legLShin": 163,
+      "legRThigh": 201,
+      "legRShin": 108.9
+     }
+    },
+    {
+     "t": 9,
+     "ease": "ease-in",
+     "dx": 114,
+     "dy": 0,
+     "pose": {
+      "torso": -22,
+      "head": -12,
+      "armLUpper": 183.9,
+      "armLFore": -166.8,
+      "armRUpper": 180.5,
+      "armRFore": 191.4,
+      "legLThigh": -185,
+      "legLShin": 166.2,
+      "legRThigh": 190,
+      "legRShin": 128.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "crash-land",
+   "name": "Crash land",
+   "category": "reactions",
+   "description": "Landing from a launch: slam down, bounce, slide, lie still. Pairs with launched-fly.",
+   "difficulty": 2,
+   "tags": [
+    "reaction",
+    "heavy"
+   ],
+   "impact": [],
+   "startPose": "air",
+   "endPose": "down",
+   "facing": "left",
+   "duration": 9,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-in",
+     "dx": 0,
+     "dy": -4,
+     "pose": {
+      "torso": -22,
+      "head": -12,
+      "armLUpper": 168.9,
+      "armLFore": -34.2,
+      "armRUpper": -99.7,
+      "armRFore": 58.3,
+      "legLThigh": -155.5,
+      "legLShin": 65.6,
+      "legRThigh": 9.9,
+      "legRShin": 150.9
+     }
+    },
+    {
+     "t": 2,
+     "ease": "ease-out",
+     "dx": 16,
+     "dy": 24,
+     "pose": {
+      "torso": -6,
+      "head": 0,
+      "armLUpper": 158.4,
+      "armLFore": -80.8,
+      "armRUpper": -203.5,
+      "armRFore": -58.5,
+      "legLThigh": -165.7,
+      "legLShin": 67.6,
+      "legRThigh": 23.4,
+      "legRShin": 153.9
+     }
+    },
+    {
+     "t": 4,
+     "ease": "ease-in",
+     "dx": 30,
+     "dy": 27,
+     "pose": {
+      "torso": -14,
+      "head": -8,
+      "armLUpper": 133,
+      "armLFore": -116.7,
+      "armRUpper": -244.7,
+      "armRFore": -113.4,
+      "legLThigh": -180.5,
+      "legLShin": 73.4,
+      "legRThigh": 149.9,
+      "legRShin": 32.6
+     }
+    },
+    {
+     "t": 9,
+     "ease": "auto",
+     "dx": 42,
+     "dy": 28,
+     "pose": {
+      "torso": -8,
+      "head": -4,
+      "armLUpper": 144.7,
+      "armLFore": -131.8,
+      "armRUpper": -231.1,
+      "armRFore": -122.7,
+      "legLThigh": -190.4,
+      "legLShin": 80,
+      "legRThigh": 150.6,
+      "legRShin": 43.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "block-impact",
+   "name": "Block impact",
+   "category": "reactions",
+   "description": "On the blocker: arms shudder and compress as a strike lands on the shield.",
+   "difficulty": 1,
+   "tags": [
+    "reaction",
+    "block"
+   ],
+   "impact": [],
+   "startPose": "any",
+   "endPose": "guard",
+   "facing": "left",
+   "duration": 5,
+   "keys": [
+    {
+     "t": 0,
+     "ease": "ease-out",
+     "dx": 3,
+     "dy": 0,
+     "pose": {
+      "torso": -99,
+      "head": -95,
+      "armLUpper": 177.2,
+      "armLFore": -41.2,
+      "armRUpper": -150.8,
+      "armRFore": -8.5,
+      "legLThigh": 136.3,
+      "legLShin": 82.1,
+      "legRThigh": 102.7,
+      "legRShin": 43.8
+     }
+    },
+    {
+     "t": 2,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -95,
+      "head": -87,
+      "armLUpper": 152.8,
+      "armLFore": -75.6,
+      "armRUpper": -183.7,
+      "armRFore": -38.3,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    },
+    {
+     "t": 5,
+     "ease": "auto",
+     "dx": 8,
+     "dy": 0,
+     "pose": {
+      "torso": -97,
+      "head": -91,
+      "armLUpper": 162.3,
+      "armLFore": -62.7,
+      "armRUpper": -170.4,
+      "armRFore": -27,
+      "legLThigh": 136.9,
+      "legLShin": 86.2,
+      "legRThigh": 106.2,
+      "legRShin": 45.1
+     }
+    }
+   ]
+  }
+ ]
+}
